@@ -108,11 +108,3 @@ Hasil evaluasi (`best_params.json`, `ringkasan_per_skenario.csv`, `ringkasan_per
 | **Ablasi 2** | Metode usulan tanpa segmentasi kulit (Bilateral Filter global pada seluruh wajah) |
 | **Ablasi 3** | Metode usulan tanpa penajaman Cored Unsharp Masking |
 | **Ablasi 4** | Metode usulan diterapkan langsung pada ruang warna RGB (tanpa pemisahan YCbCr) |
-
----
-
-## Tautan Berkas Proyek
-
-- **Laporan Akhir (PDF):** `[Tautan Google Drive Laporan]`
-- **Video Demonstrasi Sistem:** `[Tautan YouTube / Google Drive Video]`
-- **Slide Presentasi:** `[Tautan Google Drive Slide]`
